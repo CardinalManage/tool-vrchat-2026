@@ -1,0 +1,8 @@
+# kcm7-c3c8f4
+*.log
+Thumbs.db
+__pycache__/
+*.gem
+.bundle/
+*.pyc
+# rwau-f1db
