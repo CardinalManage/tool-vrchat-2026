@@ -1,0 +1,15 @@
+{
+  "build": "kcm7-c3c8f4",
+  "stack": [
+    "rust",
+    "python",
+    "ruby"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 603,
+  "rev": "79ux-2fdd"
+}
