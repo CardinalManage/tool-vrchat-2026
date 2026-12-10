@@ -1,0 +1,2 @@
+# runtime pins for tool-vrchat-2026 (kcm7-c3c8f4)
+# buqj-97a2
